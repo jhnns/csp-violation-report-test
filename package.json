@@ -1,0 +1,11 @@
+{
+  "name": "csp-violation-report-test",
+  "version": "1.0.0",
+  "description": "Test CSP violation reporting",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

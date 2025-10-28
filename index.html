@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSP Violation Report Test</title>
+</head>
+<body>
+    <h1>CSP Violation Test</h1>
+
+    <script nonce="TEST">
+        try {
+            const F = Function;
+            new F("");
+        } catch (_) {
+        }
+    </script>
+
+    <p>Open the browser's developer console to see CSP violation reports.</p>
+    <p>Check the Network tab for any POST requests to /csp-violation-report endpoint.</p>
+</body>
+</html>
